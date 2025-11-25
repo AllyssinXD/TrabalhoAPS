@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre-se</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-dark: rgba(48, 48, 58, 1);
+        --color-primary: rgba(184, 195, 232, 1);
+        --color-white: rgba(255, 255, 255, 1);
+        --color-gray: rgba(91, 95, 111, 0.97)
+      }
+    </style>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="bg-dark text-white flex justify-center items-center h-screen p-0 m-0">
+    <div class="w-80 overflow-hidden p-8">
+        <div class="overflow-hidden">
+            <img src="/logo.png" class="">
+        </div>
+        <div class="space-y-2">
+            <div class="space-y-1">
+                <label class="block text-primary underline">Nome do Negócio:</label>
+                <input type="text" class="block bg-gray w-full rounded-[2px] p-2"/>
+            </div>
+            <div class="space-y-1">
+                <label class="block text-primary underline">Seu nome:</label>
+                <input type="text" class="block bg-gray w-full rounded-[2px] p-2"/>
+            </div>
+            <div class="space-y-1">
+                <label class="block text-primary underline">E-mail:</label>
+                <input type="email" class="block bg-gray w-full rounded-[2px] p-2"/>
+            </div>
+            <div class="space-y-1">
+                <label class="block text-primary underline">Telefone:</label>
+                <input type="text" class="block bg-gray w-full rounded-[2px] p-2"/>
+            </div>
+            <div class="space-y-1">
+                <label class="block text-primary underline">Senha:</label>
+                <input type="password" class="block bg-gray w-full rounded-[2px] p-2"/>
+            </div>
+        </div>
+        <a href="index.html"><button class="block my-8 bg-primary text-dark p-4 w-full rounded-xl font-bold">Cadastrar</button></a>
+    </div>
+</body>
+</html>
